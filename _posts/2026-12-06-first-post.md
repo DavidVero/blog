@@ -8,3 +8,5 @@ This is my first post using GitHub Pages, which turns files in a GitHub reposito
 There's not much here yet. Right now this site is a sandbox for testing what GitHub Pages can do and learning GitHub as I go. Expect some experiments, some things that break, and hopefully a few that work.
 
 Check back as I keep building.
+
+- David
