@@ -80,7 +80,7 @@ The most important things were to:
 - Show today's date and opening hours automatically, so anyone who scrolls that far sees right away whether the clinic is open
 - Add every service the clinic offers, so people understand what the clinic can do for them
 - Make the language switcher less in your face and more minimal
-- Link the address to Google Maps, since that's the most relevant option
+- Link the address to Google Maps, so you can quickly navigate there (I've been told Waze gets the address wrong)
 
 What's nice about the booking button being sticky in the top menu is that we didn't need to repeat it in the footer, which saves some space.
 
@@ -92,6 +92,6 @@ On phones and tablets, the booking button sticks to the bottom of the screen ins
 
 <hr>
 
-Excited to share more updates as we progress.
+That's all for now. Excited to share more updates as we progress.
 
 -David
