@@ -3,9 +3,11 @@ title: "Motiva Santé - Header & Footer"
 date: 2026-12-18
 ---
 
-This week I finally had the chance to sit down and work on my wife's multidisciplinary health clinic website: [motivasante.com](https://motivasante.com).
+After my wife asked me many times, this week I finally had the chance to sit down and work on her multidisciplinary health clinic website: [motivasante.com](https://motivasante.com).
 
-A lot of the first week went into fixing underlying technical issues that aren't very exciting to most people. Things like site speed, image alt text, metadata and the like. The more exciting part, or at least the stuff that stands out, is the completely redesigned top menu and footer.
+Much of the first week went into understanding where the site is at, figuring out what we wanted to tackle and putting together a rough plan. From there, most of the work was fixing underlying technical issues that aren't very exciting to most people. Things like site speed, image alt text, metadata and the like.
+
+The more exciting part, or at least the stuff that stands out, is the completely redesigned top menu and footer, something people tend to neglect. A good top menu and footer sandwich the website and shape the whole experience. They need to work well on every device, but they also have to do their job. The top menu should make it easy to get around the site and show its breadth without getting overly complex (God knows how many websites have way too many options in their top menu). The footer should give people the relevant information and, again, jumping-off points into the rest of the site.
 
 ## Quick before and afters
 
@@ -84,6 +86,6 @@ What's nice about the booking button being sticky in the top menu is that we did
 
 On phones and tablets, the booking button sticks to the bottom of the screen instead of the top, with an option to call right next to it. If you're already on your phone and want to call to book, that should be one tap away.
 
-<!-- CONCLUDING THOUGHTS: David to write -->
+Excited to share more updates as we progress.
 
 -David
