@@ -13,18 +13,18 @@ If you're not interested in the thought process, here are some quick before and 
 
 **Top menu**
 
-![Old top menu]({{ "/assets/images/motiva-header-footer/header-before.png" | relative_url }})
+![Old top menu](https://davidvero.github.io/blog/assets/images/motiva-header-footer/header-before.png)
 *Before*
 
-![New top menu]({{ "/assets/images/motiva-header-footer/header-after.jpg" | relative_url }})
+![New top menu](https://davidvero.github.io/blog/assets/images/motiva-header-footer/header-after.jpg)
 *After*
 
 **Footer**
 
-![Old footer]({{ "/assets/images/motiva-header-footer/footer-before.png" | relative_url }})
+![Old footer](https://davidvero.github.io/blog/assets/images/motiva-header-footer/footer-before.png)
 *Before*
 
-![New footer]({{ "/assets/images/motiva-header-footer/footer-after.jpg" | relative_url }})
+![New footer](https://davidvero.github.io/blog/assets/images/motiva-header-footer/footer-after.jpg)
 *After*
 
 ## Top menu breakdown
@@ -53,7 +53,21 @@ What's nice about the booking button being sticky in the top menu is that we did
 
 ## Mobile and tablet
 
-<img src="{{ '/assets/images/motiva-header-footer/mobile.jpg' | relative_url }}" alt="New mobile layout with the booking bar and call button at the bottom of the screen" width="300">
+**Top menu**
+
+<p>
+<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-header-before.png" alt="Old mobile top menu" width="45%">
+<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-header-after.jpg" alt="New mobile top menu with the booking bar and call button at the bottom" width="45%">
+</p>
+<em>Before (left) and after (right)</em>
+
+**Footer**
+
+<p>
+<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-footer-before.png" alt="Old mobile footer" width="45%">
+<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-footer-after.jpg" alt="New mobile footer" width="45%">
+</p>
+<em>Before (left) and after (right)</em>
 
 On phones and tablets, the booking button sticks to the bottom of the screen instead of the top, with an option to call right next to it. If you're already on your phone and want to call to book, that should be one tap away.
 
