@@ -1,0 +1,8 @@
+# Dependabot keeps the GitHub Actions used in .github/workflows up to date.
+# This blog has no other packages (npm, gems, etc.) to watch.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
