@@ -3,7 +3,7 @@ title: "Motiva Santé - Header & Footer"
 date: 2026-12-18
 ---
 
-This week I finally had the chance to sit down and work on my wife's multidisciplinary health clinic website, [motivasante.com](https://motivasante.com).
+This week I finally had the chance to sit down and work on my wife's multidisciplinary health clinic website: [motivasante.com](https://motivasante.com).
 
 A lot of the first week went into fixing underlying technical issues that aren't very exciting to most people. Things like site speed, image alt text, metadata and the like. The more exciting part, or at least the stuff that stands out, is the completely redesigned top menu and footer.
 
@@ -11,21 +11,31 @@ A lot of the first week went into fixing underlying technical issues that aren't
 
 If you're not interested in the thought process, here are some quick before and afters.
 
-**Top menu**
+### Top menu
 
-![Old top menu](https://davidvero.github.io/blog/assets/images/motiva-header-footer/header-before.png)
-*Before*
+<div style="display:flex; flex-wrap:wrap; gap:16px; align-items:flex-start; margin-bottom:24px;">
+<figure style="flex:1 1 300px; margin:0; text-align:center;">
+<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/header-before.png" alt="Old top menu">
+<figcaption><em>(Before)</em></figcaption>
+</figure>
+<figure style="flex:1 1 300px; margin:0; text-align:center;">
+<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/header-after.jpg" alt="New top menu">
+<figcaption><em>(After)</em></figcaption>
+</figure>
+</div>
 
-![New top menu](https://davidvero.github.io/blog/assets/images/motiva-header-footer/header-after.jpg)
-*After*
+### Footer
 
-**Footer**
-
-![Old footer](https://davidvero.github.io/blog/assets/images/motiva-header-footer/footer-before.png)
-*Before*
-
-![New footer](https://davidvero.github.io/blog/assets/images/motiva-header-footer/footer-after.jpg)
-*After*
+<div style="display:flex; flex-wrap:wrap; gap:16px; align-items:flex-start; margin-bottom:24px;">
+<figure style="flex:1 1 300px; margin:0; text-align:center;">
+<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/footer-before.png" alt="Old footer">
+<figcaption><em>(Before)</em></figcaption>
+</figure>
+<figure style="flex:1 1 300px; margin:0; text-align:center;">
+<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/footer-after.jpg" alt="New footer">
+<figcaption><em>(After)</em></figcaption>
+</figure>
+</div>
 
 ## Top menu breakdown
 
@@ -53,21 +63,31 @@ What's nice about the booking button being sticky in the top menu is that we did
 
 ## Mobile and tablet
 
-**Top menu**
+### Top menu
 
-<p>
-<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-header-before.png" alt="Old mobile top menu" width="45%">
-<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-header-after.jpg" alt="New mobile top menu with the booking bar and call button at the bottom" width="45%">
-</p>
-<em>Before (left) and after (right)</em>
+<div style="display:flex; flex-wrap:wrap; gap:16px; align-items:flex-start; margin-bottom:24px;">
+<figure style="flex:1 1 140px; margin:0; text-align:center;">
+<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-header-before.png" alt="Old mobile top menu">
+<figcaption><em>(Before)</em></figcaption>
+</figure>
+<figure style="flex:1 1 140px; margin:0; text-align:center;">
+<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-header-after.jpg" alt="New mobile top menu with the booking bar and call button at the bottom">
+<figcaption><em>(After)</em></figcaption>
+</figure>
+</div>
 
-**Footer**
+### Footer
 
-<p>
-<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-footer-before.png" alt="Old mobile footer" width="45%">
-<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-footer-after.jpg" alt="New mobile footer" width="45%">
-</p>
-<em>Before (left) and after (right)</em>
+<div style="display:flex; flex-wrap:wrap; gap:16px; align-items:flex-start; margin-bottom:24px;">
+<figure style="flex:1 1 140px; margin:0; text-align:center;">
+<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-footer-before.png" alt="Old mobile footer">
+<figcaption><em>(Before)</em></figcaption>
+</figure>
+<figure style="flex:1 1 140px; margin:0; text-align:center;">
+<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-footer-after.jpg" alt="New mobile footer">
+<figcaption><em>(After)</em></figcaption>
+</figure>
+</div>
 
 On phones and tablets, the booking button sticks to the bottom of the screen instead of the top, with an option to call right next to it. If you're already on your phone and want to call to book, that should be one tap away.
 
