@@ -15,11 +15,11 @@ If you're not interested in the thought process, here are some quick before and 
 
 <div style="display:flex; flex-wrap:wrap; gap:16px; align-items:flex-start; margin-bottom:24px;">
 <figure style="flex:1 1 300px; margin:0; text-align:center;">
-<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/header-before.png" alt="Old top menu">
+<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/header-before.png" alt="Old top menu" style="width:100%;">
 <figcaption><em>(Before)</em></figcaption>
 </figure>
 <figure style="flex:1 1 300px; margin:0; text-align:center;">
-<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/header-after.jpg" alt="New top menu">
+<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/header-after.jpg" alt="New top menu" style="width:100%;">
 <figcaption><em>(After)</em></figcaption>
 </figure>
 </div>
@@ -28,11 +28,11 @@ If you're not interested in the thought process, here are some quick before and 
 
 <div style="display:flex; flex-wrap:wrap; gap:16px; align-items:flex-start; margin-bottom:24px;">
 <figure style="flex:1 1 300px; margin:0; text-align:center;">
-<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/footer-before.png" alt="Old footer">
+<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/footer-before.png" alt="Old footer" style="width:100%;">
 <figcaption><em>(Before)</em></figcaption>
 </figure>
 <figure style="flex:1 1 300px; margin:0; text-align:center;">
-<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/footer-after.jpg" alt="New footer">
+<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/footer-after.jpg" alt="New footer" style="width:100%;">
 <figcaption><em>(After)</em></figcaption>
 </figure>
 </div>
@@ -67,11 +67,11 @@ What's nice about the booking button being sticky in the top menu is that we did
 
 <div style="display:flex; flex-wrap:wrap; gap:16px; align-items:flex-start; margin-bottom:24px;">
 <figure style="flex:1 1 140px; margin:0; text-align:center;">
-<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-header-before.png" alt="Old mobile top menu">
+<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-header-before.png" alt="Old mobile top menu" style="width:100%;">
 <figcaption><em>(Before)</em></figcaption>
 </figure>
 <figure style="flex:1 1 140px; margin:0; text-align:center;">
-<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-header-after.jpg" alt="New mobile top menu with the booking bar and call button at the bottom">
+<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-header-after.jpg" alt="New mobile top menu with the booking bar and call button at the bottom" style="width:100%;">
 <figcaption><em>(After)</em></figcaption>
 </figure>
 </div>
@@ -80,11 +80,11 @@ What's nice about the booking button being sticky in the top menu is that we did
 
 <div style="display:flex; flex-wrap:wrap; gap:16px; align-items:flex-start; margin-bottom:24px;">
 <figure style="flex:1 1 140px; margin:0; text-align:center;">
-<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-footer-before.png" alt="Old mobile footer">
+<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-footer-before.png" alt="Old mobile footer" style="width:100%;">
 <figcaption><em>(Before)</em></figcaption>
 </figure>
 <figure style="flex:1 1 140px; margin:0; text-align:center;">
-<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-footer-after.jpg" alt="New mobile footer">
+<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-footer-after.jpg" alt="New mobile footer" style="width:100%;">
 <figcaption><em>(After)</em></figcaption>
 </figure>
 </div>
