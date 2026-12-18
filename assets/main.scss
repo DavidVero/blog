@@ -61,14 +61,24 @@ h1, h2, h3, h4,
   color: $grey-color;
 }
 
-// Main sections: a divider line and breathing room above each
+// Section headings
 .post-content h2 {
   font-size: 28px;
   font-weight: 600;
   margin-top: 64px;
   margin-bottom: 20px;
-  padding-top: 40px;
+}
+// Dividers between the big parts of a post (<hr> in the post)
+.post-content hr {
+  border: 0;
   border-top: 1px solid #dcdcdc;
+  margin: 56px 0 0;
+}
+.post-content hr + h2 {
+  margin-top: 40px;
+}
+.post-content hr + p {
+  margin-top: 40px;
 }
 .post-content h3 {
   font-size: 20px;

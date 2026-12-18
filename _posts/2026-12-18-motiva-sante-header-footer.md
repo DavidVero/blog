@@ -9,6 +9,8 @@ Much of the first week went into understanding where the site is at, figuring ou
 
 The more exciting part, or at least the stuff that stands out, is the completely redesigned top menu and footer, something people tend to neglect. A good top menu and footer sandwich the website and shape the whole experience. They need to work well on every device, but they also have to do their job. The top menu should make it easy to get around the site and show its breadth without getting overly complex (God knows how many websites have way too many options in their top menu). The footer should give people the relevant information and, again, jumping-off points into the rest of the site.
 
+<hr>
+
 ## Quick before and afters
 
 If you're not interested in the thought process, here are some quick before and afters:
@@ -52,6 +54,8 @@ If you're not interested in the thought process, here are some quick before and 
 </figure>
 </div>
 
+<hr>
+
 ## Top menu breakdown
 
 <img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/header-after.jpg" alt="New top menu" style="width:100%; margin-bottom:24px;">
@@ -80,11 +84,13 @@ The most important things were to:
 
 What's nice about the booking button being sticky in the top menu is that we didn't need to repeat it in the footer, which saves some space.
 
-## Mobile and tablet
+## Mobile and tablet breakdown
 
 <img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-header-after.jpg" alt="New mobile layout with the booking bar and call button at the bottom of the screen" style="width:100%; max-width:320px; display:block; margin:0 auto; margin-bottom:24px;">
 
 On phones and tablets, the booking button sticks to the bottom of the screen instead of the top, with an option to call right next to it. If you're already on your phone and want to call to book, that should be one tap away.
+
+<hr>
 
 Excited to share more updates as we progress.
 
