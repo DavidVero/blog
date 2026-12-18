@@ -1,5 +1,5 @@
-# Dependabot keeps the GitHub Actions used in .github/workflows up to date.
-# This blog has no other packages (npm, gems, etc.) to watch.
+# Dependabot checks the GitHub Actions used in .github/workflows each week.
+# There are no workflows right now, so it has nothing to update until one is added.
 version: 2
 updates:
   - package-ecosystem: "github-actions"
