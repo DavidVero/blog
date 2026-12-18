@@ -1,5 +1,5 @@
 ---
-title: "TITLE TBD"
+title: "Motiva Santé Week 1 - Header & Footer"
 date: 2026-12-18
 ---
 
