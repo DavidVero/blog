@@ -1,0 +1,118 @@
+---
+---
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap");
+
+// Minima settings (applied before the theme loads)
+$base-font-family: "Newsreader", Georgia, serif;
+$base-font-size: 19px;
+$base-line-height: 1.65;
+$text-color: #1f1f1f;
+$brand-color: #2f5d50;
+$grey-color: #6b6b6b;
+$content-width: 760px;
+
+@import "minima";
+
+// ---------- Custom styles ----------
+$heading-font: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+
+h1, h2, h3, h4,
+.site-title,
+.post-title,
+.post-list-heading,
+.footer-heading {
+  font-family: $heading-font;
+  letter-spacing: -0.01em;
+}
+
+.site-header {
+  border-top: 0;
+  border-bottom: 1px solid #e6e6e6;
+}
+.site-title,
+.site-title:visited {
+  font-weight: 600;
+  font-size: 20px;
+  color: $text-color;
+}
+
+.page-content {
+  padding-top: 56px;
+  padding-bottom: 72px;
+}
+
+// Post header: title and date
+.post-header {
+  margin-bottom: 40px;
+}
+.post-title {
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 1.15;
+  @include media-query($on-laptop) {
+    font-size: 34px;
+  }
+}
+.post-meta {
+  font-family: $heading-font;
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: $grey-color;
+}
+
+// Main sections: a divider line and breathing room above each
+.post-content h2 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-top: 64px;
+  margin-bottom: 20px;
+  padding-top: 40px;
+  border-top: 1px solid #dcdcdc;
+}
+.post-content h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 36px;
+  margin-bottom: 14px;
+}
+
+.post-content p,
+.post-content li {
+  margin-bottom: 14px;
+}
+.post-content ul {
+  margin-bottom: 24px;
+}
+
+.post-content img {
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08), 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+.post-content figcaption {
+  font-family: $heading-font;
+  font-size: 14px;
+  color: $grey-color;
+  margin-top: 8px;
+}
+
+a,
+a:visited {
+  color: $brand-color;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+// Homepage post list
+.post-list-heading {
+  font-size: 22px;
+  font-weight: 600;
+  margin-top: 48px;
+}
+.post-list > li {
+  margin-bottom: 28px;
+}
+.post-link {
+  font-family: $heading-font;
+  font-weight: 600;
+}
