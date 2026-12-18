@@ -9,7 +9,7 @@ A lot of the first week went into fixing underlying technical issues that aren't
 
 ## Quick before and afters
 
-If you're not interested in the thought process, here are some quick before and afters.
+If you're not interested in the thought process, here are some quick before and afters:
 
 ### Top menu
 
@@ -37,7 +37,22 @@ If you're not interested in the thought process, here are some quick before and 
 </figure>
 </div>
 
+### Mobile
+
+<div style="display:flex; flex-wrap:wrap; gap:16px; align-items:flex-start; margin-bottom:24px; max-width:560px; margin-left:auto; margin-right:auto;">
+<figure style="flex:1 1 180px; margin:0; text-align:center;">
+<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-header-before.png" alt="Old mobile top menu" style="width:100%;">
+<figcaption><em>(Before)</em></figcaption>
+</figure>
+<figure style="flex:1 1 180px; margin:0; text-align:center;">
+<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-header-after.jpg" alt="New mobile top menu with the booking bar and call button at the bottom" style="width:100%;">
+<figcaption><em>(After)</em></figcaption>
+</figure>
+</div>
+
 ## Top menu breakdown
+
+<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/header-after.jpg" alt="New top menu" style="width:100%; margin-bottom:24px;">
 
 The idea was to use AI for research, to see what counts as best practice for clinics, both nearby and internationally, and for websites in general. The most important things were to:
 
@@ -51,6 +66,8 @@ The last one was deliberate. A lot of people (especially the older generation) d
 
 ## Footer breakdown
 
+<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/footer-after.jpg" alt="New footer" style="width:100%; margin-bottom:24px;">
+
 The most important things were to:
 
 - Keep the relevant info from the old footer (opening hours, social pages, contact options, language switcher)
@@ -63,31 +80,7 @@ What's nice about the booking button being sticky in the top menu is that we did
 
 ## Mobile and tablet
 
-### Top menu
-
-<div style="display:flex; flex-wrap:wrap; gap:16px; align-items:flex-start; margin-bottom:24px;">
-<figure style="flex:1 1 140px; margin:0; text-align:center;">
-<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-header-before.png" alt="Old mobile top menu" style="width:100%;">
-<figcaption><em>(Before)</em></figcaption>
-</figure>
-<figure style="flex:1 1 140px; margin:0; text-align:center;">
-<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-header-after.jpg" alt="New mobile top menu with the booking bar and call button at the bottom" style="width:100%;">
-<figcaption><em>(After)</em></figcaption>
-</figure>
-</div>
-
-### Footer
-
-<div style="display:flex; flex-wrap:wrap; gap:16px; align-items:flex-start; margin-bottom:24px;">
-<figure style="flex:1 1 140px; margin:0; text-align:center;">
-<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-footer-before.png" alt="Old mobile footer" style="width:100%;">
-<figcaption><em>(Before)</em></figcaption>
-</figure>
-<figure style="flex:1 1 140px; margin:0; text-align:center;">
-<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-footer-after.jpg" alt="New mobile footer" style="width:100%;">
-<figcaption><em>(After)</em></figcaption>
-</figure>
-</div>
+<img src="https://davidvero.github.io/blog/assets/images/motiva-header-footer/mobile-header-after.jpg" alt="New mobile layout with the booking bar and call button at the bottom of the screen" style="width:100%; max-width:320px; display:block; margin:0 auto; margin-bottom:24px;">
 
 On phones and tablets, the booking button sticks to the bottom of the screen instead of the top, with an option to call right next to it. If you're already on your phone and want to call to book, that should be one tap away.
 
