@@ -21,7 +21,7 @@ For a clinic, service pages essentially function as landing pages. They should g
 
 If you just want to see the goods up front, here's what the page looked like before and after. Apologies in advance for the scrolling, but the original design was missing a lot of content.
 
-<div style="display:flex; flex-wrap:wrap; gap:16px; align-items:flex-start; margin-bottom:24px;">
+<div style="margin-top:32px; display:flex; flex-wrap:wrap; gap:16px; align-items:flex-start; margin-bottom:24px;">
 <figure style="flex:1 1 300px; margin:0; text-align:center;">
 <img src="https://davidvero.github.io/blog/assets/images/motiva-service-page/massage-before-full.jpg" alt="Old massage therapy page, full length" style="width:100%;">
 <figcaption><em>(Before)</em></figcaption>
@@ -43,7 +43,7 @@ There's not much you can do to reinvent the wheel here. You're always going to h
 - An optimized title. In this case, we're targeting the keywords "massage therapy" and "Ville Saint-Laurent"
 - A short description of what people can expect from the service
 - A CTA right away for the end goal: booking a massage
-- Breadcrumbs, so people can quickly go back up a level, in this case to Services (I know some people feel differently about breadcrumbs, but I like them)
+- Breadcrumbs, so people can quickly go back up a level, in this case to Services
 - An image, so it isn't all text
 
 You can get fancier with how you put the components together, but overall the idea stays the same.
@@ -77,7 +77,7 @@ Since we're pretty far down the page at this point, I also wanted to give people
 
 <img src="https://davidvero.github.io/blog/assets/images/motiva-service-page/section-mari.jpg" alt="Meet Mari section with credentials and a Meet the whole team button" style="width:100%; margin-bottom:24px;">
 
-It's important to know who's going to be giving you the massage. That's bare bones. But I also wanted to use this section for internal linking. I feel like that's one of the weaker points of the website: the pages don't really link to each other, so there are no jumping-off points to continue the journey, for users or for robots.
+Obviously, it's important to know who's going to be giving you the massage. But I also wanted to take this opportunity to use this section for internal linking. I feel like that's one of the weaker points of the website: the pages don't really link to each other, so there are no jumping-off points to continue the journey, for users or for robots.
 
 Here, you get everything you need to know about Mari up front. If you want to see the other practitioners at the clinic, you can click "Meet the whole team" and continue the journey that way.
 
@@ -93,10 +93,10 @@ Same thought process here. If someone has made it this far down the page and sti
 
 Last but not least, the FAQs and the final booking band. The FAQs address more objections people might have. A lot of people have preconceived notions, some right and some wrong, and it's important to address them up front, again for both the robots and the people reading.
 
-The booking band gives people one last chance to book. Something like 70% of visitors never make it past the hero section, so if someone gets this far, especially if they're human, they're clearly interested in the service. A lot of websites add a really big CTA right before the footer on every page, but it's not always necessary. You have to use some common sense. This is a service page, and if someone has scrolled this far, booking is what they're trying to do. So the option is there, but kept minimal, especially since there's no booking button in the footer. Focusing on one CTA is always ideal.
+The booking band gives people one last chance to book. Something like 70% of visitors never make it past the hero section, so if someone gets this far, especially if they're human, they're clearly interested in the service. A lot of websites add a really big CTA right before the footer on every page, but it's not always necessary. You have to use some common sense. This is a service page, and if someone has scrolled this far, booking is what they're trying to do. So the option is there, but kept minimal, especially since there's no booking button in the footer.
 
 <hr>
 
-That's all for now.
+Overall, this page came out even better than I could have hoped. The beauty of having it templated is that it'll be easy to replicate for the other service pages, minus some content and imagery. Excited to see what kind of buzz it generates online.
 
 -David
