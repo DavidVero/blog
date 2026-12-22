@@ -19,9 +19,7 @@ For a clinic, service pages essentially function as landing pages. They should g
 
 ## TL;DR
 
-If you just want to see the goods up front, here's what the page looked like before and after:
-
-### Option 1: Full page
+If you just want to see the goods up front, here's what the page looked like before and after. Apologies in advance for the scrolling, but the original design was missing a lot of content.
 
 <div style="display:flex; flex-wrap:wrap; gap:16px; align-items:flex-start; margin-bottom:24px;">
 <figure style="flex:1 1 300px; margin:0; text-align:center;">
@@ -30,19 +28,6 @@ If you just want to see the goods up front, here's what the page looked like bef
 </figure>
 <figure style="flex:1 1 300px; margin:0; text-align:center;">
 <img src="https://davidvero.github.io/blog/assets/images/motiva-service-page/massage-after-full.jpg" alt="New massage therapy page, full length" style="width:100%;">
-<figcaption><em>(After)</em></figcaption>
-</figure>
-</div>
-
-### Option 2: Top of the page
-
-<div style="display:flex; flex-wrap:wrap; gap:16px; align-items:flex-start; margin-bottom:24px;">
-<figure style="flex:1 1 300px; margin:0; text-align:center;">
-<img src="https://davidvero.github.io/blog/assets/images/motiva-service-page/massage-before-top.jpg" alt="Top of the old massage therapy page" style="width:100%;">
-<figcaption><em>(Before)</em></figcaption>
-</figure>
-<figure style="flex:1 1 300px; margin:0; text-align:center;">
-<img src="https://davidvero.github.io/blog/assets/images/motiva-service-page/massage-after-top.jpg" alt="Top of the new massage therapy page" style="width:100%;">
 <figcaption><em>(After)</em></figcaption>
 </figure>
 </div>
