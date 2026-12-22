@@ -11,7 +11,7 @@ The more exciting part, or at least the stuff that stands out, is the completely
 
 <hr>
 
-## Quick before and afters
+## TL;DR
 
 If you're not interested in the thought process, here are some quick before and afters:
 
