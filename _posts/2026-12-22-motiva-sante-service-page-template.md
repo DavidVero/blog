@@ -97,6 +97,8 @@ The booking band gives people one last chance to book. Something like 70% of vis
 
 <hr>
 
-Overall, this page came out even better than I could have hoped. The beauty of having it templated is that it'll be easy to replicate for the other service pages, minus some content and imagery. Excited to see what kind of buzz it generates online.
+Overall, this page came out even better than I could have hoped. The beauty of having it templated is that it'll be easy to replicate for the other service pages, minus some content and imagery. 
+
+I'm curious to see what it does for the numbers.
 
 -David
