@@ -34,13 +34,15 @@ Listen, I know time is money. If you don't feel like reading the rest, here's th
 
 <img src="https://davidvero.github.io/blog/assets/images/motiva-contact-page/section-intro.jpg" alt="Hero section of the new contact page with the message form" style="width:100%; margin-bottom:24px;">
 
-The goal for the hero section was to give as much relevant information as possible. That includes the form itself, where people can send a message straight to the clinic, as well as the other ways to get in touch: phone, fax and email, if you don't want to use the form.
+The goal for the hero section was to give as much relevant information as possible:
 
-It was also another chance to nudge people toward the end goal, which is booking an appointment. Even though the sticky menu at the top already has a booking button, you never know. Maybe someone sees it here and thinks, "You know what, I might as well just book." That's the hope, anyway. But I didn't want it to overshadow the form, since getting in touch is the main point of this page. That's why the booking button is an outline version, so it doesn't steal attention. Depending on your screen size, you might not see all of this information at once, but you'll always see "Send message" and "Book an appointment".
+- The form itself, so people can send a message straight to the clinic
+- Other ways to get in touch if you don't want to use the form: phone, fax and email
+- Another chance to nudge people toward the end goal, which is booking an appointment. Even though the sticky menu at the top already has a booking button, you never know. Maybe someone sees it here and thinks, "You know what, I might as well just book."
+- An outline version of that booking button, so it doesn't overshadow the form, since getting in touch is the main point of this page
+- "Send message" and "Book an appointment" always on screen, even if smaller screens don't show all of this information at once
 
-Another thing I noticed on the original form: when you sent a message, you'd get a little check mark that said "Your submission was successful", but the form would also empty out, so it was easy to miss. That's a big deal, especially for people who don't have the best eye for detail. They might not notice it and send the form again, and the clinic ends up with double messages. So the new version swaps the form for a clear confirmation that the message has been sent and that the clinic will be in touch.
-
-<div style="margin-top:8px; display:flex; flex-wrap:wrap; gap:16px; align-items:center; margin-bottom:24px;">
+<div style="margin-top:8px; display:flex; flex-wrap:wrap; gap:16px; align-items:flex-end; margin-bottom:24px;">
 <figure style="flex:1 1 280px; margin:0; text-align:center;">
 <img src="https://davidvero.github.io/blog/assets/images/motiva-contact-page/form-confirm-before.png" alt="Old contact form confirmation message" style="width:100%;">
 <figcaption><em>(Before)</em></figcaption>
@@ -51,7 +53,9 @@ Another thing I noticed on the original form: when you sent a message, you'd get
 </figure>
 </div>
 
-As a little bonus tip: in Elementor, you can turn on what's called a honeypot field, which catches bots. It's a small anti-spam measure that doesn't affect the user experience, but it helps keep the inbox clean on the back end.
+Another thing I noticed on the original form: when you sent a message, you'd get a little check mark that said "Your submission was successful", but the form would also empty out, so it was easy to miss. That's a big deal, especially for people who don't have the best eye for detail. They might not notice it and send the form again, and the clinic ends up with double messages. So the new version swaps the form for a clear confirmation that the message has been sent and that the clinic will be in touch.
+
+*As a little bonus tip: in Elementor, you can turn on what's called a honeypot field, which catches bots. It's a small anti-spam measure that doesn't affect the user experience, but it helps keep the inbox clean on the back end.*
 
 ### The rest
 
@@ -65,8 +69,8 @@ And then, of course, a basic FAQ. It doesn't cover every objection someone might
 
 <hr>
 
-This was a fairly easy page to tackle, since most of the components were already there. It mostly needed some overall polish: the small details that make things feel more personal, more fluid and more optimized. At the end of the day, a contact page is optimized for humans. AI may crawl it, and maybe one day it'll send messages through the form, but for now an AI could just find the email address and send an email directly. People are the ones who'll actually use it.
+This was a fairly easy page to tackle, since most of the components were already there. It mostly needed some overall polish: the small details that make things feel more personal, more fluid and more optimized.
 
-And if you're reading this, please don't spam the form.
+If you happen to be reading this, all I ask is that you please don't spam the form.
 
 -David
