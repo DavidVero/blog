@@ -9,7 +9,7 @@ date: 2026-12-23
 
 ## TL;DR
 
-If you just want to see the goods up front, here's what the page looked like before and after:
+Listen, I know time is money. If you don't feel like reading the rest, here's the before and after of the contact page:
 
 <div style="margin-top:32px; display:flex; flex-wrap:wrap; gap:16px; align-items:flex-start; margin-bottom:24px;">
 <figure style="flex:1 1 300px; margin:0; text-align:center;">
