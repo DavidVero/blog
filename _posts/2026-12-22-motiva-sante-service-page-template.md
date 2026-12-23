@@ -34,7 +34,9 @@ If you just want to see the goods up front, here's what the page looked like bef
 
 <hr>
 
-## Hero
+## Breakdowns
+
+### Hero
 
 <img src="https://davidvero.github.io/blog/assets/images/motiva-service-page/section-hero.jpg" alt="Hero section of the new massage therapy page" style="width:100%; margin-bottom:24px;">
 
@@ -48,7 +50,7 @@ There's not much you can do to reinvent the wheel here. You're always going to h
 
 You can get fancier with how you put the components together, but overall the idea stays the same.
 
-## What it is, how it works, benefits and your first visit
+### What it is, how it works, benefits and your first visit
 
 <img src="https://davidvero.github.io/blog/assets/images/motiva-service-page/section-what-how.jpg" alt="What is massage therapy and How it works sections" style="width:100%; margin-bottom:24px;">
 
@@ -65,7 +67,7 @@ These sections are all about giving information up front, again for both the bot
 
 Even though this is basically an information dump, I tried to make it as pleasing to the eye as possible by visualizing each part differently. "What is massage therapy?" is tricky, and there's not much you can do there. "How it works" uses short labelled blocks that draw your eye to whatever you need. The benefits have check marks to show all the positive outcomes. And the first visit is broken up like a clock.
 
-## Where do you feel it?
+### Where do you feel it?
 
 <img src="https://davidvero.github.io/blog/assets/images/motiva-service-page/section-where.jpg" alt="Interactive Where do you feel it section with a body map" style="width:100%; margin-bottom:24px;">
 
@@ -73,7 +75,7 @@ I really like this section, and I'm actually quite proud of finding the interact
 
 Since we're pretty far down the page at this point, I also wanted to give people another option to book a massage, but a subtle one. I know the sticky menu is always there, but having another way to book while people are reading and digesting the information is always good.
 
-## Meet Mari
+### Meet Mari
 
 <img src="https://davidvero.github.io/blog/assets/images/motiva-service-page/section-mari.jpg" alt="Meet Mari section with credentials and a Meet the whole team button" style="width:100%; margin-bottom:24px;">
 
@@ -81,13 +83,13 @@ Obviously, it's important to know who's going to be giving you the massage. But 
 
 Here, you get everything you need to know about Mari up front. If you want to see the other practitioners at the clinic, you can click "Meet the whole team" and continue the journey that way.
 
-## Other care
+### Other care
 
 <img src="https://davidvero.github.io/blog/assets/images/motiva-service-page/section-other-care.jpg" alt="Other care at Motiva Santé section linking to the other services" style="width:100%; margin-bottom:24px;">
 
 Same thought process here. If someone has made it this far down the page and still hasn't booked, they're probably still exploring and want to know what else the clinic can do for them. This section adds more internal links, so they can keep exploring without using the menu and follow a set path. If they're not sure about massage therapy, they might see there's physio or another service that fits better.
 
-## FAQs and final booking
+### FAQs and final booking
 
 <img src="https://davidvero.github.io/blog/assets/images/motiva-service-page/section-faq-booking.jpg" alt="FAQs and the final Ready when you are booking band" style="width:100%; margin-bottom:24px;">
 

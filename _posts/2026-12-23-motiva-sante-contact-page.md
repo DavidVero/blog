@@ -3,7 +3,11 @@ title: "Motiva Santé - Contact Page"
 date: 2026-12-23
 ---
 
-<!-- INTRO: David's brain dump to come -->
+Nowadays, with AI, it's still important to have a good contact page: a way for people to reach out directly without having to dig around for an email address or pick up the phone.
+
+That's why I made sure to tackle Motiva Santé's contact page next: [motivasante.com/contact](https://motivasante.com/contact/).
+
+The goal here was to give everyone a clear, direct line to the clinic, along with other ways to get in touch, like phone or fax. It also needed the information you'd expect on a contact page, such as the address and the hours, plus an FAQ that addresses objections up front.
 
 <hr>
 
@@ -22,7 +26,7 @@ Listen, I know time is money. If you don't feel like reading the rest, here's th
 </figure>
 </div>
 
-<!-- BREAKDOWN SECTIONS: to come (images ready: section-intro.jpg, section-map.jpg, section-faq.jpg) -->
+<!-- BREAKDOWNS (to come): <hr> then ## Breakdowns, ### Hero (incl. form confirmation before/after), ### The rest (map, hours, FAQ). Images ready: section-intro.jpg, section-map.jpg, section-faq.jpg, form-confirm-*.png -->
 
 <hr>
 
