@@ -69,8 +69,8 @@ And then, of course, a basic FAQ. It doesn't cover every objection someone might
 
 <hr>
 
-This was a fairly easy page to tackle, since most of the components were already there. It mostly needed some overall polish: the small details that make things feel more personal, more fluid and more optimized.
+This was a fairly easy page to tackle, since most of the components were already there. The focus here was more about polish and attention to detail, so the page feels more personal, more fluid and, of course, more optimized.
 
-If you happen to be reading this, all I ask is that you please don't spam the form.
+By the way, if you happen to read this, please do not spam the form.
 
 -David
