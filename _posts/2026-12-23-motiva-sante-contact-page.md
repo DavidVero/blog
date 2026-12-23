@@ -13,7 +13,7 @@ The goal here was to give everyone a clear, direct line to the clinic, along wit
 
 ## TL;DR
 
-Listen, I know time is money. If you don't feel like reading the rest, here's the before and after of the contact page:
+Listen, I know time is a valuable commodity these days. So if you don't want to understand my thought process, here's the before and after of the contact page:
 
 <div style="margin-top:32px; display:flex; flex-wrap:wrap; gap:16px; align-items:flex-start; margin-bottom:24px;">
 <figure style="flex:1 1 300px; margin:0; text-align:center;">
