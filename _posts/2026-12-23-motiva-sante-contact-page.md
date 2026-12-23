@@ -59,7 +59,7 @@ As a little bonus tip: in Elementor, you can turn on what's called a honeypot fi
 
 Not a lot changed here. We reused the arch shape from the rest of the site for the map, just to match the style, and hid the Google Maps pop-up and controls, which made the original look anything but sleek and modern. Next to it, you have a link to open Google Maps and the opening hours. If you're trying to find the clinic, the two things you need are where it is and when it's open, so having both in one view is really nice.
 
-<img src="https://davidvero.github.io/blog/assets/images/motiva-contact-page/section-faq.jpg" alt="FAQ section of the new contact page" style="width:100%; margin-bottom:24px;">
+<img src="https://davidvero.github.io/blog/assets/images/motiva-contact-page/section-faq.jpg" alt="FAQ section of the new contact page" style="width:100%; margin-top:24px; margin-bottom:24px;">
 
 And then, of course, a basic FAQ. It doesn't cover every objection someone might have, but the questions are more general and more relevant to someone who's looking to get in touch. The hope is to answer the most common questions in advance, so the clinic gets fewer emails about simple things. You want to get ahead of those questions and make people feel as comfortable as possible.
 
