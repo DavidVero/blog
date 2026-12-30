@@ -11,7 +11,7 @@ It's often neglected, and for good reason. How often do people actually land on 
 
 ## TL;DR
 
-<!-- TL;DR LINE: to come -->
+Here's a quick look at the before and after (on the live site, the animation only plays once. I set it to loop here just for the blog):
 
 <div style="margin-top:32px; display:flex; flex-wrap:wrap; gap:16px; align-items:flex-end; margin-bottom:24px;">
 <figure style="flex:1 1 300px; margin:0; text-align:center;">
@@ -37,5 +37,7 @@ So the idea was to make it a bit more exciting, hence the little GIF. There's no
 Then there's getting people back out. Motiva Santé isn't a big site, so a search bar isn't needed. More choices just means more room for analysis paralysis, so you're better off with clear paths. Here, that's one button back to the homepage.
 
 <hr>
+
+There probably won't be much else this week with the holidays, but I'm looking forward to finishing this project off in the new year.
 
 -David
