@@ -21,7 +21,17 @@ It's often neglected, and for good reason. How often do people actually land on 
 <!-- AFTER IMAGE: to come once the new 404 page is live -->
 </div>
 
-<!-- BREAKDOWNS: to come -->
+<hr>
+
+## Breakdown
+
+Obviously, you don't want people landing on your 404 page (if they do, it usually points to poor site hygiene). But it happens, and people will end up there at some point.
+
+So the idea was to make it a bit more exciting, hence the little GIF. There's not much you can do on a 404 page, so going visual made sense. The clinic works with exercise bands a lot, so we leaned into that, and a band breaking is a fitting way to show that something broke.
+
+Then there's getting people back out. Motiva Santé isn't a big site, so a search bar isn't needed. More choices just means more room for analysis paralysis, so you're better off with clear paths. Here, that's one button back to the homepage.
+
+<!-- AFTER IMAGE / GIF for the breakdown: to come -->
 
 <hr>
 
